@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="@drawable/bottom_sheet_background"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <TextView
+            android:id="@+id/tvWarningTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:ellipsize="end"
+            android:lines="1"
+            android:text="이런 의견은 싫어요"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/warningSkull"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_marginTop="2dp"
+            android:src="@drawable/ic_skull_20"
+            app:layout_constraintEnd_toStartOf="@+id/warningSkullText"
+            app:layout_constraintTop_toTopOf="@+id/warningSkullText" />
+
+        <TextView
+            android:id="@+id/warningSkullText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:lines="2"
+            android:paddingStart="16dp"
+            android:paddingEnd="24dp"
+            android:text="욕설, 비방 등 이유없이 반대편을 불쾌하게 하는 의견"
+            android:textColor="@color/label_secondary"
+            android:textSize="17sp"
+            android:textStyle="normal"
+            app:layout_constraintStart_toEndOf="@+id/warningSkull"
+            app:layout_constraintTop_toBottomOf="@+id/tvWarningTitle" />
+
+        <ImageView
+            android:id="@+id/warningXMark"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_x_mark_20"
+            app:layout_constraintBottom_toBottomOf="@+id/warningXMarkText"
+            app:layout_constraintEnd_toStartOf="@+id/warningXMarkText"
+            app:layout_constraintTop_toTopOf="@+id/warningXMarkText" />
+
+        <TextView
+            android:id="@+id/warningXMarkText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:lines="1"
+            android:paddingStart="16dp"
+            android:paddingEnd="24dp"
+            android:text="잘못된 정보가 포함된 의견"
+            android:textColor="@color/label_secondary"
+            android:textSize="17sp"
+            android:textStyle="normal"
+            app:layout_constraintStart_toEndOf="@+id/warningSkull"
+            app:layout_constraintTop_toBottomOf="@+id/warningSkullText" />
+
+        <ImageView
+            android:id="@+id/warningDevil"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_devill_20"
+            app:layout_constraintBottom_toBottomOf="@+id/warningDevilText"
+            app:layout_constraintEnd_toStartOf="@+id/warningDevilText"
+            app:layout_constraintTop_toTopOf="@+id/warningDevilText" />
+
+        <TextView
+            android:id="@+id/warningDevilText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:lines="1"
+            android:paddingStart="16dp"
+            android:paddingEnd="24dp"
+            android:text="이슈와 관련 없는 글이나 광고"
+            android:textColor="@color/label_secondary"
+            android:textSize="17sp"
+            android:textStyle="normal"
+            app:layout_constraintBottom_toTopOf="@+id/warningText"
+            app:layout_constraintStart_toEndOf="@+id/warningDevil"
+            app:layout_constraintTop_toBottomOf="@+id/warningXMarkText" />
+
+        <TextView
+            android:id="@+id/warningText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:lines="3"
+            android:text="형법 제313조 신용훼손죄에 의하여 허위사실유포 기타 위계로써 사람의 신용을 훼손한 자는 5년 이하의 징역, 또는 1,500만 원 이하의 벌금에 처해질 수 있어요."
+            android:textColor="@color/label_secondary"
+            android:textSize="12sp"
+            android:textStyle="normal"
+            app:layout_constraintBottom_toTopOf="@+id/btnConfirm"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/warningDevilText" />
+
+        \
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnConfirm"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="4dp"
+            android:background="@drawable/agree_bg_round_rectangle"
+            android:backgroundTint="@color/blue_primary"
+            android:stateListAnimator="@null"
+            android:text="확인"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/warningText" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/fragment_login">
+
+    <dialog
+        android:id="@+id/termsDialogFragment"
+        android:name="com.dangercloz.issue_maker.ui.view.TermsDialogFragment"
+        android:label="fragment_terms"
+        tools:layout="@layout/fragment_terms" />
+
+    <fragment
+        android:id="@+id/fragment_login"
+        android:name="com.dangercloz.issue_maker.ui.view.LoginFragment"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_fragment_home"
+            app:destination="@id/fragment_home" />
+        <action
+            android:id="@+id/action_fragment_login_to_hilt_TermsDialogFragment"
+            app:destination="@id/hilt_TermsDialogFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/fragment_home"
+        android:name="com.dangercloz.issue_maker.ui.view.HomeFragment"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_fragment_home_to_fragment_issue_list"
+            app:destination="@id/fragment_issue_list" />
+        <action
+            android:id="@+id/action_fragment_home_to_fragment_issue"
+            app:destination="@id/fragment_issue" />
+        <action
+            android:id="@+id/action_fragment_home_to_settingsFragment"
+            app:destination="@id/settingsFragment"
+            app:enterAnim="@anim/slide_up_in"
+            app:popExitAnim="@anim/slide_down_out" />
+    </fragment>
+    <fragment
+        android:id="@+id/hilt_TermsDialogFragment"
+        android:name="com.dangercloz.issue_maker.ui.view.Hilt_TermsDialogFragment"
+        android:label="Hilt_TermsDialogFragment">
+        <action
+            android:id="@+id/action_hilt_TermsDialogFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.dangercloz.issue_maker.ui.view.ProfileFragment"
+        android:label="fragment_profile"
+        tools:layout="@layout/fragment_profile">
+        <action
+            android:id="@+id/action_profileFragment_to_fragment_home"
+            app:destination="@id/fragment_home" />
+    </fragment>
+    <fragment
+        android:id="@+id/fragment_issue_list"
+        android:name="com.dangercloz.issue_maker.ui.view.IssueListFragment"
+        tools:layout="@layout/fragment_issue_list">
+        <action
+            android:id="@+id/action_fragment_issue_list_to_fragment_issue"
+            app:destination="@id/fragment_issue" />
+        <action
+            android:id="@+id/action_fragment_issue_list_to_issuesSortDialog"
+            app:destination="@id/issuesSortDialog" />
+        <action
+            android:id="@+id/action_fragment_issue_list_to_issuesSortDialog2"
+            app:destination="@id/issuesSortDialog" />
+        <action
+            android:id="@+id/action_fragment_issue_list_to_fragment_home"
+            app:destination="@id/fragment_home" />
+    </fragment>
+    <fragment
+        android:id="@+id/fragment_issue"
+        android:name="com.dangercloz.issue_maker.ui.view.IssueFragment"
+        tools:layout="@layout/fragment_issue">
+        <argument
+            android:name="issue"
+            app:argType="com.dangercloz.issue_maker.data.IssueItem"
+            app:nullable="true" />
+        <action
+            android:id="@+id/action_fragment_issue_to_commentWarningDialogFragment"
+            app:destination="@id/commentWarningDialogFragment" />
+        <argument
+            android:name="participation"
+            android:defaultValue="@null"
+            app:argType="com.dangercloz.issue_maker.data.ParticipationItem"
+            app:nullable="true" />
+    </fragment>
+    <fragment
+        android:id="@+id/issuesSortDialog"
+        android:name="com.dangercloz.issue_maker.ui.view.IssuesSortDialogFragment"
+        android:label="IssuesSortDialog">
+        <action
+            android:id="@+id/action_issuesSortDialog_to_fragment_issue_list2"
+            app:destination="@id/fragment_issue_list" />
+    </fragment>
+    <fragment
+        android:id="@+id/commentWarningDialogFragment"
+        android:name="com.dangercloz.issue_maker.ui.view.CommentWarningDialogFragment"
+        android:label="CommentWarningDialogFragment">
+        <action
+            android:id="@+id/action_commentWarningDialogFragment_to_commentDialogFragment"
+            app:destination="@id/commentDialogFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/commentDialogFragment"
+        android:name="com.dangercloz.issue_maker.ui.view.CommentDialogFragment"
+        android:label="CommentDialogFragment">
+        <action
+            android:id="@+id/action_commentDialogFragment_to_commentCancelDialogFragment"
+            app:destination="@id/commentCancelDialogFragment"
+            app:popUpTo="@id/commentWarningDialogFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+    <fragment
+        android:id="@+id/commentCancelDialogFragment"
+        android:name="com.dangercloz.issue_maker.ui.view.CommentCancelDialogFragment"
+        android:label="CommentCancelDialogFragment">
+        <action
+            android:id="@+id/action_commentCancelDialogFragment_to_fragment_issue"
+            app:destination="@id/fragment_issue" />
+    </fragment>
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.dangercloz.issue_maker.ui.view.SettingsFragment"
+        android:label="SettingsFragment">
+        <action
+            android:id="@+id/action_settingsFragment_to_profileEditFragment"
+            app:destination="@id/profileEditFragment" />
+        <action
+            android:id="@+id/action_settingsFragment_to_accountFragment"
+            app:destination="@id/accountFragment" />
+        <action
+            android:id="@+id/action_settingsFragment_to_noticeListFragment"
+            app:destination="@id/noticeListFragment" />
+        <action
+            android:id="@+id/action_settingsFragment_to_participationListFragment"
+            app:destination="@id/participationListFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/profileEditFragment"
+        android:name="com.dangercloz.issue_maker.ui.view.ProfileEditFragment"
+        android:label="ProfileEditFragment">
+        <argument
+            android:name="nickname"
+            app:argType="string" />
+        <argument
+            android:name="imageProfile"
+            app:argType="integer" />
+    </fragment>
+    <fragment
+        android:id="@+id/accountFragment"
+        android:name="com.dangercloz.issue_maker.ui.view.AccountFragment"
+        android:label="AccountFragment">
+        <action
+            android:id="@+id/action_accountFragment_to_fragment_login"
+            app:destination="@id/fragment_login"
+            app:popUpTo="@id/settingsFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+    <fragment
+        android:id="@+id/noticeListFragment"
+        android:name="com.dangercloz.issue_maker.ui.view.NoticeListFragment"
+        android:label="NoticeListFragment">
+        <action
+            android:id="@+id/action_noticeListFragment_to_noticeFragment"
+            app:destination="@id/noticeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/noticeFragment"
+        android:name="com.dangercloz.issue_maker.ui.view.NoticeFragment"
+        android:label="NoticeFragment">
+        <argument
+            android:name="notice"
+            app:argType="com.dangercloz.issue_maker.data.NoticeItem" />
+    </fragment>
+    <fragment
+        android:id="@+id/participationListFragment"
+        android:name="com.dangercloz.issue_maker.ui.view.ParticipationListFragment"
+        android:label="ParticipationListFragment">
+        <action
+            android:id="@+id/action_participationListFragment_to_fragment_issue"
+            app:destination="@id/fragment_issue" />
+    </fragment>
+</navigation>

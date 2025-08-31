@@ -1,0 +1,71 @@
+{
+  "project_info": {
+    "project_number": "839039530982",
+    "project_id": "issuemaker-544cd",
+    "storage_bucket": "issuemaker-544cd.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:839039530982:android:56d1123726e1c5b9e54827",
+        "android_client_info": {
+          "package_name": "com.dangercloz.issue_maker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "839039530982-6sseg9rvcv36kceub3ghshdmlkc0n1is.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.dangercloz.issue_maker",
+            "certificate_hash": "ae5b2244578cb6dafe13a767b80712ab09798267"
+          }
+        },
+        {
+          "client_id": "839039530982-n4njfvqs9g4c1nskbcll120qt8iakr4m.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.dangercloz.issue_maker",
+            "certificate_hash": "ee2fb1597bd6658574013d44f90d62509c224af4"
+          }
+        },
+        {
+          "client_id": "839039530982-psldmar6u27fkd6daiatbb0i90pelspa.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.dangercloz.issue_maker",
+            "certificate_hash": "752397bd85752b44c6c7b7800fad57c35b55daa5"
+          }
+        },
+        {
+          "client_id": "839039530982-rk6imr8v914i6mv0uecc6e4tofkol8vh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5APx8iaW_rkzrfhtkQXrPLAoHm_l24Ns"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "839039530982-rk6imr8v914i6mv0uecc6e4tofkol8vh.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "839039530982-eritjnbo1ke27b66928t2vks6a633fjh.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.dangercloz.IssueMaker.flutter"
+              }
+            }
+          ]
+        }
+      },
+      "admob_app_id": "ca-app-pub-9263895083101178~2274029061"
+    }
+  ],
+  "configuration_version": "1"
+}

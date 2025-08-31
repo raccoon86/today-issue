@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="blue_primary">#4880EE</color>
+    <color name="blue_secondary">#4D4880EE</color>
+    <color name="red_primary">#DD4457</color>
+    <color name="red_secondary">#1ADD4457</color>
+    <color name="grey_primary">#D2D6DA</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="secondary">#F8F8F8</color>
+    <color name="blue_home_button_background">#4880EE</color>
+    <color name="gray_content_background">#F8F8F8</color>
+    <color name="label_secondary">#505866</color>
+    <color name="main_carousel_blue_background">#3C57F3</color>
+    <color name="main_carousel_blue_agree">#74FFB4</color>
+    <color name="main_carousel_blue_disagree">#CC74FFB4</color>
+    <color name="main_carousel_red_background">#EF384F</color>
+    <color name="main_carousel_red_agree">#CCFFFFFF</color>
+    <color name="main_carousel_red_disagree">#FFFFFF</color>
+    <color name="comment_badge">#FDF3E0</color>
+    <color name="comment_badge_text">#E27400</color>
+    <color name="comment_text_color">#8D94A0</color>
+    <color name="dialog_background">#80000000</color>
+    <color name="text_gray">#B1B8C0</color>
+    <color name="fill_color_secondary">#F2F4F6</color>
+</resources>

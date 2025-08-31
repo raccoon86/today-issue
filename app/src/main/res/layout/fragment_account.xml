@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingStart="20dp"
+    android:paddingTop="50dp"
+    android:paddingEnd="20dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/btnBackSection"
+        android:layout_width="0dp"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/white"
+        android:paddingStart="4dp"
+        android:paddingEnd="4dp"
+        app:layout_constraintEnd_toStartOf="@+id/titleSection"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/btnBackSettings"
+            android:layout_width="12dp"
+            android:layout_height="20dp"
+            android:background="@drawable/ic_back_arrow_24"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/titleSection"
+        android:layout_width="0dp"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/white"
+        app:layout_constraintBottom_toTopOf="@+id/settingsSection"
+        app:layout_constraintEnd_toStartOf="@+id/headerSection"
+        app:layout_constraintHorizontal_weight="8"
+        app:layout_constraintStart_toEndOf="@id/btnBackSection"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:gravity="center"
+            android:text="내 계정"
+            android:textColor="@color/black"
+            android:textSize="17dp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/headerSection"
+        android:layout_width="0dp"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/white"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toEndOf="@+id/titleSection"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/settingsSection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_chainStyle="spread"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/titleSection">
+
+        <ImageView
+            android:id="@+id/imageLogout"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_marginTop="25dp"
+            android:src="@drawable/ic_btn_arrow_right_gray"
+            app:layout_constraintBottom_toTopOf="@+id/imageUnregister"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/swMention" />
+
+        <ImageView
+            android:id="@+id/imageUnregister"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_marginTop="25dp"
+            android:src="@drawable/ic_btn_arrow_right_gray"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/imageLogout" />
+
+        <TextView
+            android:id="@+id/tvAlarm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="알람 허용"
+            android:textColor="@color/black"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@+id/swAlarm"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/swAlarm" />
+
+        <TextView
+            android:id="@+id/tvNewIssue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="새로운 이슈 등록"
+            android:textColor="@color/label_secondary"
+            android:textSize="15sp"
+            app:layout_constraintBottom_toBottomOf="@+id/swNewIssue"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/swNewIssue" />
+
+        <TextView
+            android:id="@+id/tvFreeBoard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="자유게시판 댓글"
+            android:textColor="@color/label_secondary"
+            android:textSize="15sp"
+            app:layout_constraintBottom_toBottomOf="@+id/swFreeBoard"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/swFreeBoard" />
+
+        <TextView
+            android:id="@+id/tvMention"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="사용자를 멘션"
+            android:textColor="@color/label_secondary"
+            android:textSize="15sp"
+            app:layout_constraintBottom_toBottomOf="@+id/swMention"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/swMention" />
+
+        <TextView
+            android:id="@+id/tvLogOut"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:lines="1"
+            android:text="로그아웃"
+            android:textColor="@color/black"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@+id/imageLogout"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/imageLogout" />
+
+        <TextView
+            android:id="@+id/tvUnregister"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:lines="1"
+            android:text="회원탈퇴"
+            android:textColor="@color/black"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@+id/imageUnregister"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/imageUnregister" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/swFreeBoard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:thumb="@drawable/thumb"
+            app:layout_constraintBottom_toTopOf="@+id/swMention"
+            app:layout_constraintTop_toBottomOf="@+id/swNewIssue"
+            app:track="@drawable/track" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/swNewIssue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:thumb="@drawable/thumb"
+            app:layout_constraintBottom_toTopOf="@id/swFreeBoard"
+            app:layout_constraintTop_toBottomOf="@+id/swAlarm"
+            app:track="@drawable/track" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/swMention"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:thumb="@drawable/thumb"
+            app:layout_constraintBottom_toTopOf="@+id/imageLogout"
+            app:layout_constraintTop_toBottomOf="@+id/swFreeBoard"
+            app:track="@drawable/track" />
+
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/swAlarm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:thumb="@drawable/thumb"
+            app:layout_constraintBottom_toTopOf="@id/swNewIssue"
+            app:layout_constraintTop_toTopOf="parent"
+            app:track="@drawable/track" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

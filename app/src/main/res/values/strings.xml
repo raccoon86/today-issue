@@ -1,0 +1,40 @@
+<resources>
+    <!--    <string name="google_app_id">839039530982-rk6imr8v914i6mv0uecc6e4tofkol8vh.apps.googleusercontent.com</string>-->
+    <string name="default_notification_channel_name" translatable="true">IssueMaker</string>
+    <string name="default_notification_channel_id" translatable="false">fcm_default_channel</string>
+    <string name="msg_token_fmt" translatable="false">token : %s</string>
+    <string name="app_name">오늘의 이슈</string>
+    <string name="intro_message">오늘 사람들이 하는 이야기</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="cd_login_image_message">오늘 사람들이 하는 이야기</string>
+    <string name="cd_login_image_logo">52</string>
+
+    <string name="label_login_button_google">Google로 시작하기</string>
+    <string name="label_login_button_twitter">Twitter로 시작하기</string>
+    <string name="label_login_button_apple">Apple로 시작하기</string>
+    <string name="cd_login_button_google">Google 로그인 버튼</string>
+    <string name="cd_login_button_twitter">Twitter 로그인 버튼</string>
+    <string name="cd_login_button_apple">Apple 로그인 버튼</string>
+    <string name="cd_login_logo_google">Google 로고 이미지</string>
+    <string name="cd_login_logo_twitter">Twitter 로고 이미지</string>
+    <string name="cd_login_logo_apple">Apple 로고 이미지</string>
+
+    <string name="label_term_button_agree">동의</string>
+    <string name="label_term_button_close">닫기</string>
+    <string name="cd_term_button_agree">동의 버튼</string>
+    <string name="cd_term_button_close">닫기 버튼</string>
+
+    <string name="cd_home_button_menu_open">메뉴 열림</string>
+    <string name="cd_home_button_menu_close">메뉴 닫힘</string>
+    <string name="tv_issue_confirm_vote_title">정말로 투표하시겠어요?</string>
+    <string name="tv_issue_confirm_vote_desc">한번 투표한 의견은 수정/취소가 불가능해요.\n해당 이슈에 투표하시겠어요?</string>
+    <string name="sort_title">정렬방법</string>
+    <string name="sort_latest">최신순</string>
+    <string name="sort_vote">투표수 많은 순</string>
+    <string name="sort_comment">코멘트 많은 순</string>
+    <string name="sort_popularity">인기순</string>
+    <string name="sort_agree">좋다</string>
+    <string name="sort_disagree">별로다</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 1. progress 가 증가함에 따라 늘어나는 부분 -->
+    <item android:id="@android:id/progress">
+        <scale android:scaleWidth="100%">
+            <shape>
+                <corners
+                    android:bottomRightRadius="3dp"
+                    android:topRightRadius="3dp" />
+                <solid android:color="@color/main_carousel_blue_disagree" />
+            </shape>
+        </scale>
+    </item>
+</layer-list>

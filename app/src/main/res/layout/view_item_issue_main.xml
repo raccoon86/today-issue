@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mainCarouselIssue"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="20dp"
+    android:layout_marginTop="16dp"
+    android:layout_marginEnd="20dp"
+    android:background="@drawable/drawable_main_carousel_blue_bg_round_rectangle"
+    android:paddingStart="20dp"
+    android:paddingTop="20dp"
+    android:paddingEnd="16dp"
+    android:paddingBottom="20dp">
+
+    <ProgressBar
+        android:id="@+id/pbAgree"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="60dp"
+        android:progress="80"
+        android:progressDrawable="@drawable/drawable_main_blue_agree_progressbar"
+        android:scaleY="1"
+        app:layout_constraintBottom_toBottomOf="@+id/tvAgreeTitle"
+        app:layout_constraintStart_toEndOf="@+id/tvAgreeTitle"
+        app:layout_constraintTop_toTopOf="@+id/tvAgreeTitle" />
+
+    <ProgressBar
+        android:id="@+id/pbDisagree"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="60dp"
+        android:progress="20"
+        android:progressDrawable="@drawable/drawable_main_blue_disgree_progressbar"
+        android:scaleY="1"
+        app:layout_constraintBottom_toBottomOf="@+id/tvDisagreeTitle"
+        app:layout_constraintStart_toEndOf="@+id/tvDisagreeTitle"
+        app:layout_constraintTop_toTopOf="@+id/tvDisagreeTitle" />
+
+    <TextView
+        android:id="@+id/tvDisagreeTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="별로다"
+        android:textColor="@color/white"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvAgreeTitle" />
+
+    <TextView
+        android:id="@+id/tvHotIssueMain"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="백신패스  \n여러분의 생각은?"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvAgreeTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="좋다"
+        android:textColor="@color/white"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvHotIssueMain" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
